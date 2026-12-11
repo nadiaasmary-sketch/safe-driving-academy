@@ -1,0 +1,57 @@
+/* ===== أنواع الإشارات ===== */
+.lesson-section h3 {
+    color: var(--olive);
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+/* ===== بطاقات الإشارات ===== */
+.signs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 15px;
+}
+.sign-card {
+    padding: 25px 15px;
+    text-align: center;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: 0.3s;
+}
+.sign-card:hover {
+    transform: translateY(-5px);
+    border-color: #A5CBAA;
+    background: white;
+}
+.sign-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+.sign-card h3 {
+    font-size: 21px;
+}
+.lesson-section .sign-card p {
+    font-size: 15px;
+    color: #587362;
+}
+
+/* صندوق تذكر دائما */
+.signs-advice {
+    margin: 20px 0 0;
+}
+
+@media (max-width: 900px) {
+    .signs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .signs-grid {
+        grid-template-columns: 1fr;
+    }
+}

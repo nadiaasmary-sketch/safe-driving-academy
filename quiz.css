@@ -1,0 +1,98 @@
+/* ===== الأسئلة ===== */
+.question {
+    margin-top: 12px;
+    padding: 15px 18px;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+.question p {
+    font-weight: bold;
+    color: var(--green);
+    margin-bottom: 10px;
+}
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.options button {
+    font: inherit;
+    font-size: 14px;
+    padding: 7px 16px;
+    background: white;
+    color: var(--green);
+    border: 1px solid #C3D4C5;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+.options button:hover {
+    border-color: var(--green);
+    transform: translateY(-2px);
+}
+
+/* بعد الإجابة يقفل السؤال */
+.done button {
+    pointer-events: none;
+}
+.options .right {
+    background: var(--light-green);
+    border-color: var(--olive);
+    font-weight: bold;
+}
+.options .wrong {
+    background: #FBE6E3;
+    border-color: #D0675A;
+    color: #8A2D22;
+}
+
+/* صورة الإشارة والتوضيح */
+.question img {
+    width: 80px;
+    display: block;
+    margin-bottom: 10px;
+}
+.question .tip {
+    display: none;
+    font-weight: normal;
+    font-size: 14px;
+    margin: 8px 0 0;
+}
+.done .tip {
+    display: block;
+}
+
+/* ===== النتيجة ===== */
+.score {
+    display: none;
+    margin-top: 20px;
+    padding: 22px;
+    text-align: center;
+    background: var(--green);
+    border-radius: 14px;
+}
+.score.visible {
+    display: block;
+    animation: fadeUp 0.5s;
+}
+.score b {
+    font-size: 34px;
+    color: white;
+}
+.score p {
+    color: var(--light-green);
+    margin: 4px 0 14px;
+}
+.retry {
+    display: inline-block;
+    padding: 9px 20px;
+    background: white;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.retry:hover {
+    background: var(--light-green);
+}

@@ -1,0 +1,35 @@
+/* ===== الأسئلة الشائعة ===== */
+details {
+    margin-top: 10px;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+details[open] {
+    background: white;
+    border-color: #A5CBAA;
+}
+summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+summary::-webkit-details-marker {
+    display: none;
+}
+summary::after {
+    content: "+";
+    font-size: 20px;
+    color: var(--olive);
+    transition: 0.3s;
+}
+details[open] summary::after {
+    transform: rotate(45deg);
+}
+details p {
+    padding: 0 18px 14px;
+    animation: fadeUp 0.4s;
+}
