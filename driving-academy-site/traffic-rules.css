@@ -1,0 +1,133 @@
+/* ===== مدة القراءة والفهرس ===== */
+.lesson-meta {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 4px 14px;
+    background: var(--soft-green);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    font-size: 13px;
+    color: var(--olive);
+}
+.toc {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+.toc a {
+    padding: 6px 15px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+.toc a:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-2px);
+}
+.lesson-section h3 {
+    color: var(--olive);
+    font-size: 17px;
+    margin: 18px 0 6px;
+}
+
+/* ===== البطاقات الصغيرة ===== */
+.mini-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+.mini-card {
+    padding: 14px 16px;
+    background: var(--soft-green);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.mini-card:hover {
+    transform: translateY(-4px);
+    background: var(--light-green);
+}
+.mini-card b {
+    display: block;
+    font-size: 15px;
+}
+.mini-card span {
+    font-size: 13px;
+    color: #587362;
+}
+
+/* ===== خطوات الحادث ===== */
+.steps {
+    list-style: none;
+    counter-reset: step;
+}
+.steps li {
+    counter-increment: step;
+    position: relative;
+    padding-right: 46px;
+    margin: 14px 0;
+}
+.steps li::before {
+    content: counter(step);
+    position: absolute;
+    right: 0;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    text-align: center;
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+    font-weight: bold;
+}
+
+/* ===== أرقام الطوارئ ===== */
+.phones {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+.phone {
+    padding: 16px 10px;
+    text-align: center;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    font-size: 13px;
+    color: var(--gray);
+    transition: 0.3s;
+}
+.phone b {
+    display: block;
+    font-size: 28px;
+}
+.phone:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-4px);
+}
+.phone:hover b {
+    color: white;
+}
+
+/* ===== زر الرجوع للأعلى ===== */
+.to-top {
+    position: fixed;
+    bottom: 24px;
+    left: 24px;
+    width: 46px;
+    height: 46px;
+    line-height: 46px;
+    text-align: center;
+    border-radius: 50%;
+    background: var(--green);
+    color: white;
+    font-size: 20px;
+    box-shadow: 0 6px 16px #174F3840;
+}
+.to-top:hover {
+    background: var(--olive);
+}

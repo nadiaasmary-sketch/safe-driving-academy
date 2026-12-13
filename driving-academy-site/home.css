@@ -1,0 +1,538 @@
+/* ===== الألوان ===== */
+:root {
+    --green: #174F38;
+    --olive: #397653;
+    --light-green: #DCEBDD;
+    --soft-green: #EEF5EC;
+    --cream: #F8F7EF;
+    --text: #456252;
+    --gray: #66806D;
+    --border: #D5E5D6;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: var(--cream);
+    color: var(--green);
+    line-height: 1.8;
+}
+
+/* ===== الترويسة ===== */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px 4%;
+    background: white;
+    border-bottom: 1px solid var(--border);
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+.logo h2 {
+    font-size: 18px;
+}
+.logo p {
+    font-size: 11px;
+    color: var(--gray);
+}
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+}
+.navbar a {
+    padding: 8px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+.navbar a:hover,
+.navbar a.active {
+    background: var(--green);
+    color: white;
+}
+
+/* ===== الواجهة الرئيسية ===== */
+.hero {
+    min-height: 370px;
+    display: flex;
+    align-items: center;
+    padding: 40px 7%;
+    background: linear-gradient(to left, #174F38F2, #174F3870 55%, transparent),
+                url("images/hero.jpg") center / cover;
+}
+.hero-content {
+    width: 48%;
+    max-width: 600px;
+    color: white;
+}
+.welcome {
+    display: inline-block;
+    font-size: 13px;
+    background: #FFFFFF30;
+    padding: 7px 15px;
+    border-radius: 25px;
+}
+.hero h1 {
+    font-size: 38px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+.hero p {
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+.main-button {
+    display: inline-block;
+    padding: 11px 22px;
+    background: white;
+    color: var(--green);
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.main-button:hover {
+    background: var(--light-green);
+    transform: translateY(-2px);
+}
+
+/* ===== المقدمة والعناوين ===== */
+.intro {
+    background: white;
+    padding: 40px 8%;
+}
+.section-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+.section-heading span {
+    display: block;
+    color: var(--olive);
+    font-size: 14px;
+    font-weight: bold;
+}
+.section-heading h2 {
+    font-size: 31px;
+    margin: 8px 0;
+}
+.section-heading p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* ===== الخريطة يسار والخدمات يمين ===== */
+.main-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.5fr;
+    gap: 28px;
+    align-items: start;
+    direction: ltr;
+    padding: 40px 4%;
+}
+.map-section,
+.academy {
+    direction: rtl;
+}
+.map-section {
+    margin-top: 95px;
+    padding: 12px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 5px 18px #0000000D;
+}
+.map-section img {
+    display: block;
+    width: 100%;
+    padding: 5px;
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+/* ===== بطاقات الخدمات ===== */
+.course-grid {
+    display: grid;
+    gap: 14px;
+}
+.course-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-height: 125px;
+    padding: 14px 18px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    box-shadow: 0 4px 13px #0000000D;
+    transition: 0.3s;
+}
+.course-card:hover {
+    transform: translateY(-3px);
+    border-color: #A5CBAA;
+    box-shadow: 0 8px 20px #174F3818;
+}
+
+/* أيقونة البطاقة وأيقونة الأقسام بنفس الشكل */
+.course-icon, .section-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #E5F3E6, #C5E2CA);
+    border: 1px solid #A5CBAA;
+    transition: 0.3s;
+}
+.course-icon {
+    min-width: 72px;
+    height: 72px;
+    font-size: 43px;
+    border-radius: 17px;
+    box-shadow: 0 4px 10px #174F3815;
+}
+.course-card:hover .course-icon {
+    background: #B9DCBF;
+    transform: scale(1.06);
+}
+.course-card h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+}
+.course-card p {
+    font-size: 14px;
+    color: #587362;
+}
+.course-card span {
+    font-size: 13px;
+    font-weight: bold;
+    color: var(--olive);
+}
+
+/* ===== النصيحة ===== */
+.advice {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 20px 4% 25px;
+    padding: 17px 23px;
+    background: var(--light-green);
+    border: 1px solid #C9DDCB;
+    border-radius: 12px;
+}
+.advice-icon {
+    min-width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--green);
+    color: white;
+    border-radius: 50%;
+    font-size: 23px;
+}
+.advice h3 {
+    font-size: 16px;
+}
+.advice p {
+    font-size: 13px;
+    color: var(--text);
+}
+
+/* ===== التذييل ===== */
+footer {
+    background: var(--green);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+footer > p {
+    margin-top: 5px;
+}
+.sources {
+    font-size: 11px;
+    color: var(--light-green);
+}
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+.footer-logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+.footer-logo h3 {
+    font-size: 15px;
+}
+.footer-logo p {
+    color: var(--light-green);
+    font-size: 11px;
+}
+
+/* ===== مشترك للصفحات الداخلية ===== */
+.page-content {
+    max-width: 1500px;
+    min-height: 580px;
+    margin: auto;
+    padding: 30px 4% 65px;
+}
+.lesson {
+    max-width: 1000px;
+    margin: auto;
+}
+.schools-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+.breadcrumb {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    color: #777;
+}
+.breadcrumb a {
+    color: var(--olive);
+}
+.back-home {
+    padding: 9px 18px;
+    border: 1px solid var(--green);
+    border-radius: 9px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+.back-home:hover {
+    background: var(--green);
+    color: white;
+}
+.lesson-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.lesson-heading h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+.heading-line {
+    width: 100px;
+    height: 2px;
+    background: var(--olive);
+}
+.lesson-heading p {
+    color: var(--text);
+    font-size: 17px;
+}
+
+/* الإطار الأبيض للأقسام */
+.lesson-section {
+    margin-top: 20px;
+    padding: 26px 28px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 4px 13px #0000000D;
+    transition: 0.3s;
+    animation: fadeUp 0.7s ease;
+}
+.lesson-section:hover {
+    border-color: #A5CBAA;
+    box-shadow: 0 8px 20px #174F3814;
+}
+.lesson-section h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+.lesson-section p,
+.lesson-section li {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 2;
+}
+.lesson-section b {
+    color: var(--green);
+}
+.lesson-section ul {
+    padding-right: 20px;
+}
+.lesson-section li::marker {
+    color: var(--olive);
+}
+.section-icon {
+    min-width: 48px;
+    height: 48px;
+    font-size: 25px;
+    border-radius: 14px;
+}
+.lesson-section:hover .section-icon {
+    transform: scale(1.08) rotate(-4deg);
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+}
+
+/* ===== الشاشات المتوسطة ===== */
+@media (max-width: 1000px) {
+    .header {
+        justify-content: center;
+    }
+    .main-layout {
+        gap: 18px;
+    }
+    .section-heading h2 {
+        font-size: 26px;
+    }
+    .course-card {
+        min-height: 115px;
+        padding: 14px;
+        gap: 12px;
+    }
+    .course-icon {
+        min-width: 62px;
+        height: 62px;
+        font-size: 37px;
+    }
+    .course-card p {
+        font-size: 12px;
+    }
+}
+
+/* ===== الجوال ===== */
+@media (max-width: 750px) {
+    .header {
+        flex-direction: column;
+        padding: 12px;
+    }
+    .navbar a {
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+    .hero {
+        min-height: 320px;
+        padding: 25px;
+    }
+    .hero-content {
+        width: 85%;
+    }
+    .hero h1 {
+        font-size: 29px;
+    }
+    .intro {
+        padding: 30px 20px;
+    }
+    .section-heading h2 {
+        font-size: 25px;
+    }
+    .main-layout {
+        grid-template-columns: 1fr;
+        direction: rtl;
+        padding: 25px 4%;
+        gap: 25px;
+    }
+    .map-section {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    .page-content {
+        padding: 22px 4% 40px;
+    }
+    .lesson-heading h1 {
+        font-size: 27px;
+        gap: 10px;
+    }
+    .heading-line {
+        width: 45px;
+    }
+    .lesson-heading p {
+        font-size: 14px;
+    }
+    .lesson-section {
+        padding: 20px 18px;
+    }
+    .lesson-section h2 {
+        font-size: 19px;
+    }
+}
+
+/* ===== الجوال الصغير ===== */
+@media (max-width: 480px) {
+    .hero {
+        min-height: 290px;
+        padding: 20px;
+    }
+    .hero-content {
+        width: 100%;
+    }
+    .hero h1 {
+        font-size: 25px;
+    }
+    .main-layout {
+        padding: 20px 15px;
+    }
+    .section-heading h2 {
+        font-size: 22px;
+    }
+    .course-card {
+        min-height: 105px;
+        padding: 12px;
+    }
+    .course-icon {
+        min-width: 55px;
+        height: 55px;
+        font-size: 33px;
+    }
+    .advice {
+        margin: 15px;
+        padding: 13px;
+    }
+    .breadcrumb,
+    .back-home {
+        font-size: 12px;
+    }
+    .back-home {
+        padding: 7px 12px;
+    }
+    .lesson-heading h1 {
+        font-size: 23px;
+    }
+    .heading-line {
+        display: none;
+    }
+}
